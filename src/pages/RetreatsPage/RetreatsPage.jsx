@@ -3,6 +3,7 @@ import { FaWhatsapp } from 'react-icons/fa'
 import styles from './RetreatsPage.module.css'
 import { useLanguage } from '../../i18n/LanguageContext'
 import SEO, { SITE_URL } from '../../components/SEO/SEO'
+import PropertyMap from '../../components/PropertyMap/PropertyMap'
 import { business } from '../../data/business'
 import { suites } from '../../data/suites'
 
@@ -187,6 +188,8 @@ export default function RetreatsPage() {
           ))}
         </dl>
       </section>
+
+      <PropertyMap id="property-map" />
 
       <section className={styles.spaces}>
         <div className={styles.sectionHeader}>

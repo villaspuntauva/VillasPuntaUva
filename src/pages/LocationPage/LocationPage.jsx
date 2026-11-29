@@ -4,6 +4,7 @@ import { LuMapPin } from 'react-icons/lu'
 import styles from './LocationPage.module.css'
 import { useLanguage } from '../../i18n/LanguageContext'
 import SEO from '../../components/SEO/SEO'
+import PropertyMap from '../../components/PropertyMap/PropertyMap'
 
 const seoText = {
   en: {
@@ -191,6 +192,9 @@ export default function LocationPage() {
           aria-label={t('pages.altBeach14')}
         />
       </section>
+
+      {/* Aerial map of the property and group capacity */}
+      <PropertyMap id="property-map" />
 
       {/* Section 4: Caribbean side vs Pacific side */}
       <section id="compare" className={styles.compareSection}>
