@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { IoBedOutline, IoPeopleOutline } from 'react-icons/io5'
+import { MdBeachAccess } from 'react-icons/md'
 import {
   LuBadgePercent,
   LuBath,
@@ -25,6 +26,7 @@ import {
 } from 'react-icons/lu'
 import {
   calculateSuiteStay,
+  getBeachAccess,
   getLowestNightlyRate,
   getHolidayMinNightDates,
   getLocalizedSuite,
@@ -249,9 +251,9 @@ function Gallery({ suite }) {
   )
 }
 
-function Fact({ icon, label }) {
+function Fact({ icon, label, highlight = false }) {
   return (
-    <span className={styles.fact}>
+    <span className={`${styles.fact} ${highlight ? styles.factHighlight : ''}`}>
       {icon}
       {label}
     </span>
@@ -734,6 +736,7 @@ export default function SuiteDetailPage() {
               <Fact icon={<IoPeopleOutline size={20} />} label={`${suite.sleeps} ${t('common.guests')}`} />
               <Fact icon={<IoBedOutline size={20} />} label={suite.bedsLabel} />
               <Fact icon={<LuBath size={20} />} label={suite.bathsLabel} />
+              <Fact icon={<MdBeachAccess size={20} />} label={getBeachAccess(suite, language).label} highlight={suite.privateBeachPath} />
             </div>
             <p>{suite.description}</p>
           </div>

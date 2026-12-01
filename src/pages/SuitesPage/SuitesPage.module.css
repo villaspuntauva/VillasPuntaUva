@@ -256,6 +256,25 @@
   gap: 10px;
 }
 
+.beachAccess {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+  min-height: 38px;
+  border-radius: var(--border-radius);
+  background-color: var(--color-bg-sand);
+  color: var(--color-text);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.beachAccessPrivate {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
 .spec {
   display: flex;
   min-height: 42px;

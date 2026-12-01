@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect, useCallback } from 'react'
 import { HiChevronLeft, HiChevronRight } from 'react-icons/hi'
-import { getLocalizedSuites } from '../../data/suites'
+import { getBeachAccess, getLocalizedSuites } from '../../data/suites'
 import SuiteCard from '../../components/SuiteCard/SuiteCard'
 import CarouselPause from '../../components/CarouselPause/CarouselPause'
 import styles from './SuitesGallery.module.css'
@@ -130,6 +130,7 @@ export default function SuitesGallery() {
                   bedrooms={suite.bedrooms}
                   bathrooms={suite.bathrooms}
                   description={suite.shortDescription}
+                  beachAccess={getBeachAccess(suite, language)}
                 />
               </div>
             ))}

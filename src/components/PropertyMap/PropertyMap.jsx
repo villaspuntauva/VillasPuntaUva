@@ -22,7 +22,7 @@ const content = {
   en: {
     eyebrow: 'The property',
     heading: `Room for ${roundedDown}+ guests in one place`,
-    text: `Five villas share one gated property with the infinity pool, gym, and yoga platform, so a group of ${propertySleeps} can stay together, or up to ${propertyMaxGuests} with extra guests. Need more room? Villa Cacha and Villa Carey are across the road at our sister property, Villas Arrecife, bringing the total to ${allSleeps} guests.`,
+    text: `Five villas share one gated property with the infinity pool, gym, and yoga platform, so a group of ${propertySleeps} can stay together, or up to ${propertyMaxGuests} with extra guests. Need more room? Villa Cacha and Villa Carey are across the road at our sister property, Villas Arrecife, with their own private path to the beach, bringing the total to ${allSleeps} guests.`,
     villa: (suite) => `${suite.bedrooms} ${suite.bedrooms === 1 ? 'bedroom' : 'bedrooms'} · sleeps ${suite.sleeps}`,
     totalLabel: 'Whole property',
     total: `${propertyBedrooms} bedrooms · sleeps ${propertySleeps}`,
@@ -33,7 +33,7 @@ const content = {
   es: {
     eyebrow: 'La propiedad',
     heading: `Espacio para más de ${roundedDown} huéspedes en un solo lugar`,
-    text: `Cinco villas comparten una misma propiedad cerrada con la piscina infinita, el gimnasio y la plataforma de yoga, así que un grupo de ${propertySleeps} personas puede hospedarse junto, o hasta ${propertyMaxGuests} con huéspedes adicionales. ¿Necesita más espacio? Villa Cacha y Villa Carey están al otro lado de la calle, en nuestra propiedad hermana Villas Arrecife, para un total de ${allSleeps} huéspedes.`,
+    text: `Cinco villas comparten una misma propiedad cerrada con la piscina infinita, el gimnasio y la plataforma de yoga, así que un grupo de ${propertySleeps} personas puede hospedarse junto, o hasta ${propertyMaxGuests} con huéspedes adicionales. ¿Necesita más espacio? Villa Cacha y Villa Carey están al otro lado de la calle, en nuestra propiedad hermana Villas Arrecife, con su propio sendero privado a la playa, para un total de ${allSleeps} huéspedes.`,
     villa: (suite) => `${suite.bedrooms} ${suite.bedrooms === 1 ? 'habitación' : 'habitaciones'} · ${suite.sleeps} huéspedes`,
     totalLabel: 'Toda la propiedad',
     total: `${propertyBedrooms} habitaciones · ${propertySleeps} huéspedes`,

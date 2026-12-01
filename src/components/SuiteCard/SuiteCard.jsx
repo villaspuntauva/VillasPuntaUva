@@ -2,11 +2,12 @@ import { Link } from 'react-router-dom'
 import { IoBedOutline } from 'react-icons/io5'
 import { LuBath } from 'react-icons/lu'
 import { HiArrowRight } from 'react-icons/hi'
+import { MdBeachAccess } from 'react-icons/md'
 import PlaceholderImage from '../PlaceholderImage/PlaceholderImage'
 import styles from './SuiteCard.module.css'
 import { useLanguage } from '../../i18n/LanguageContext'
 
-export default function SuiteCard({ name, location, slug, image, bedrooms, bathrooms, description }) {
+export default function SuiteCard({ name, location, slug, image, bedrooms, bathrooms, description, beachAccess }) {
   const { t, localizePath } = useLanguage()
   return (
     <div className={styles.card}>
@@ -33,6 +34,12 @@ export default function SuiteCard({ name, location, slug, image, bedrooms, bathr
           />
           <h3 className={styles.frontName}>{name}</h3>
           <p className={styles.frontLocation}>{location}</p>
+          {beachAccess && (
+            <p className={`${styles.frontBeach} ${beachAccess.privatePath ? styles.frontBeachPrivate : ''}`}>
+              <MdBeachAccess size={14} aria-hidden="true" />
+              {beachAccess.label}
+            </p>
+          )}
         </div>
       </div>
 

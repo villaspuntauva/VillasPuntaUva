@@ -51,6 +51,10 @@ const sharedBeachImages = [
   '/images/beach/arrecife-punta-uva-42.webp',
 ]
 
+// Villa Cacha and Villa Carey (Villas Arrecife) have a private on-property
+// path to the beach; lead their Beach section with the aerial path map.
+const arrecifeBeachImages = ['/images/beach/villas-arrecife-private-beach-path-map.webp', ...sharedBeachImages]
+
 const mariposaFeaturedGallery = [...makeSuiteImages('mariposa', [1, 8, 30, 37]), sharedPoolFeatureImage]
 const mariposaPhotoSections = makePhotoSections('mariposa', [
   { title: 'Kitchen', numbers: [1, 2, 4] },
@@ -122,7 +126,7 @@ const cachaPhotoSections = makePhotoSections('cacha', [
   { title: 'Patio', numbers: [10, 11, 12, 13, 22] },
   { title: 'Pool', numbers: [40, 41, 42, 43, 44] },
   { title: 'Exterior', numbers: [2, 3] },
-  { title: 'Beach', images: sharedBeachImages },
+  { title: 'Beach', images: arrecifeBeachImages },
 ])
 
 const careyFeaturedGallery = [...makeSuiteImages('carey', [12, 2, 5, 7]), sharedPoolFeatureImage]
@@ -134,7 +138,7 @@ const careyPhotoSections = makePhotoSections('carey', [
   { title: 'Balcony', numbers: [6, 7, 8] },
   { title: 'Exterior', numbers: [1, 5] },
   { title: 'Pool', images: sharedPoolImages },
-  { title: 'Beach', images: sharedBeachImages },
+  { title: 'Beach', images: arrecifeBeachImages },
 ])
 
 const colibriFeaturedGallery = [...makeSuiteImages('colibri', [2, 8, 6, 12]), sharedPoolFeatureImage]
@@ -669,12 +673,13 @@ export const suites = [
     bathsLabel: '2 baths',
     cleaningFee: 125,
     petFriendly: true,
+    privateBeachPath: true,
     seoTitle: 'Villa Cacha Punta Uva | 3-Bedroom Villa, Private Natural Pool',
-    seoDescription: '3-bedroom wood home for 6 with a private chemical-free natural pool, big decks, A/C and fruit trees, a 7-min walk to Punta Uva beach. Pets welcome.',
+    seoDescription: '3-bedroom wood home for 6 with a private chemical-free natural pool, A/C and fruit trees, under 5 min to Punta Uva beach via a private path. Pets welcome.',
     shortDescription:
       'A natural wood three-bedroom home with expansive decks, private natural pool, and lush fruit-tree surroundings.',
     description:
-      'Villa Cacha feels like stepping into a private slice of rainforest, with three bedrooms, two bathrooms, air conditioning, and a private natural pool filtered by plants and lava rock. The all-wood home sits on a lush 13-acre retreat surrounded by fruit trees, sloths, monkeys, and birds, about a seven-minute walk from Arrecife/Punta Uva Beach. Expansive decks, peaceful grounds, and a spring-like pool experience make it especially memorable for guests who want nature, privacy, and comfort in one place.',
+      'Villa Cacha feels like stepping into a private slice of rainforest, with three bedrooms, two bathrooms, air conditioning, and a private natural pool filtered by plants and lava rock. The all-wood home sits on a lush 13-acre retreat surrounded by fruit trees, sloths, monkeys, and birds, under a 5-minute walk from Arrecife/Punta Uva Beach via our private path (about 7 minutes via the public access). Expansive decks, peaceful grounds, and a spring-like pool experience make it especially memorable for guests who want nature, privacy, and comfort in one place.',
     sleepingArrangements: [
       { label: 'Bedroom 1', bed: '1 King Bed', image: '/images/suites/cacha/cacha-24.webp' },
       { label: 'Bedroom 2', bed: '1 Queen Bed', image: '/images/suites/cacha/cacha-29.webp' },
@@ -689,7 +694,7 @@ export const suites = [
       'Private tropical living with modern comforts',
     ],
     sharedAmenities: ['Private natural pool', 'Parking'],
-    amenitiesPreview: ['Private natural pool', 'Public beach access 7 minute walk', 'Kitchen', 'Wi-Fi', 'Air conditioning', 'Private barbecue grill'],
+    amenitiesPreview: ['Private natural pool', 'Private beach path under 5 minute walk (public access about 7 minutes)', 'Kitchen', 'Wi-Fi', 'Air conditioning', 'Private barbecue grill'],
     amenities: [
       {
         title: 'Bathroom',
@@ -705,7 +710,7 @@ export const suites = [
       },
       {
         title: 'Outdoor and location',
-        items: ['Public beach access 7 minute walk', 'Private entrance', 'Patio or balcony', 'Backyard', 'Outdoor furniture', 'Outdoor dining area', 'Private gas barbecue grill'],
+        items: ['Private beach path under 5 minute walk (public access about 7 minutes)', 'Private entrance', 'Patio or balcony', 'Backyard', 'Outdoor furniture', 'Outdoor dining area', 'Private gas barbecue grill'],
       },
       {
         title: 'Parking and services',
@@ -719,7 +724,7 @@ export const suites = [
       },
       {
         title: 'Other things to note',
-        items: ['The private natural pool uses no chemicals and is filtered by plants, lava rocks, small fish, and harmless tadpoles.', 'Please shower thoroughly before entering the natural pool.', 'One bedroom and one bathroom are accessed from outside the main house.', 'Construction on the property is currently paused; guests will be notified if it resumes.'],
+        items: ["Private beach path: Our on-property path reaches Playa Arrecife in under 5 minutes. The path is weather-dependent — after heavy rain it may be closed for safety, and you'll use the public beach access instead, about a 7-minute walk.", 'The private natural pool uses no chemicals and is filtered by plants, lava rocks, small fish, and harmless tadpoles.', 'Please shower thoroughly before entering the natural pool.', 'One bedroom and one bathroom are accessed from outside the main house.', 'Construction on the property is currently paused; guests will be notified if it resumes.'],
       },
       {
         title: 'Not included',
@@ -766,12 +771,13 @@ export const suites = [
     bathsLabel: '1 bath',
     cleaningFee: 50,
     petFriendly: true,
+    privateBeachPath: true,
     seoTitle: 'Villa Carey Punta Uva | 2-Bedroom Home with A/C, Sleeps 4',
-    seoDescription: 'Cozy 2-bedroom wood home with A/C in each room, a porch and infinity pool access next door, a 7-min walk to Punta Uva beach, Costa Rica.',
+    seoDescription: 'Cozy 2-bedroom wood home with A/C in each room, a porch and infinity pool access next door, under 5 min to Punta Uva beach via a private path.',
     shortDescription:
       'A cozy two-bedroom wood home with air conditioning, porch seating, and shared infinity pool access nearby.',
     description:
-      'Villa Carey is a charming two-bedroom wood home designed for quiet mornings, easy cooking, and relaxed wildlife watching from the porch. Each bedroom has a queen bed, TV, and air conditioning, while the beach is about a seven-minute stroll away. Set within a 13-acre retreat with exotic fruit trees and access to a shared infinity pool at our sister property, about a 2-minute walk away, it is a cozy option for a peaceful Caribbean stay.',
+      'Villa Carey is a charming two-bedroom wood home designed for quiet mornings, easy cooking, and relaxed wildlife watching from the porch. Each bedroom has a queen bed, TV, and air conditioning, while the beach is under a 5-minute walk away via our private path (about 7 minutes via the public access). Set within a 13-acre retreat with exotic fruit trees and access to a shared infinity pool at our sister property, about a 2-minute walk away, it is a cozy option for a peaceful Caribbean stay.',
     sleepingArrangements: [
       { label: 'Bedroom 1', bed: '1 Queen Bed', image: '/images/suites/carey/carey-10.webp' },
       { label: 'Bedroom 2', bed: '1 Queen Bed', image: '/images/suites/carey/carey-12.webp' },
@@ -785,7 +791,7 @@ export const suites = [
       'Peaceful Caribbean setting',
     ],
     sharedAmenities: ['Parking'],
-    amenitiesPreview: ['Public beach access 7 minute walk', 'Shared infinity pool', 'Kitchen', 'Wi-Fi', 'Air conditioning', 'Patio or balcony'],
+    amenitiesPreview: ['Private beach path under 5 minute walk (public access about 7 minutes)', 'Shared infinity pool', 'Kitchen', 'Wi-Fi', 'Air conditioning', 'Patio or balcony'],
     amenities: [
       {
         title: 'Bathroom',
@@ -801,7 +807,7 @@ export const suites = [
       },
       {
         title: 'Outdoor and location',
-        items: ['Public beach access 7 minute walk', 'Patio or balcony', 'Backyard'],
+        items: ['Private beach path under 5 minute walk (public access about 7 minutes)', 'Patio or balcony', 'Backyard'],
       },
       {
         title: 'Parking and services',
@@ -816,6 +822,7 @@ export const suites = [
       {
         title: 'Other things to note',
         items: [
+          "Private beach path: Our on-property path reaches Playa Arrecife in under 5 minutes. The path is weather-dependent — after heavy rain it may be closed for safety, and you'll use the public beach access instead, about a 7-minute walk.",
           'Construction on the property is currently paused; guests will be notified if it resumes.',
           'The infinity pool is located at our sister property, about a 2-minute walk away.',
         ],
@@ -888,6 +895,17 @@ export const getNightlyRate = (suite, date) => {
   const season = isLowSeasonDate(date) ? 'low' : 'high'
   const dayType = isWeekendDate(date) ? 'weekend' : 'weekday'
   return getRatesForDate(suite, date)[season][dayType]
+}
+
+// Villa Cacha and Villa Carey have a private on-property path that reaches
+// the (public) beach in under 5 minutes; the other villas are a 5-minute
+// walk via the public access. Keep the beach itself described as public.
+export const getBeachAccess = (suite, language = 'en') => {
+  const es = language === 'es'
+  if (suite.privateBeachPath) {
+    return { privatePath: true, label: es ? 'Sendero privado a la playa · menos de 5 min' : 'Private beach path · under 5 min' }
+  }
+  return { privatePath: false, label: es ? 'A 5 min caminando de la playa' : '5-min walk to the beach' }
 }
 
 export const getLowestNightlyRate = (suite, referenceDate = new Date()) => {
@@ -1039,7 +1057,7 @@ export const calculateSuiteStay = (suite, arrival, departure, guests, pets = 0) 
 const spanishSuiteText = {
   'Kitchen': 'Cocina', 'Dining Room': 'Comedor', 'Living Room': 'Sala', 'Patio': 'Patio', 'Pool': 'Piscina', 'Gym & Yoga Platform': 'Gimnasio y plataforma de yoga', 'Beach': 'Playa', 'Balcony': 'Balcón', 'Exterior': 'Exterior', 'Bathroom': 'Baño', 'Studio': 'Estudio',
   'Bedroom 1': 'Habitación 1', 'Bedroom 2': 'Habitación 2', 'Bedroom 3': 'Habitación 3', 'Bedroom 4': 'Habitación 4', 'Bedroom 5': 'Habitación 5', '1 King Bed': '1 cama king', '1 Queen Bed': '1 cama queen',
-  'Infinity pool': 'Piscina infinita', 'Gym': 'Gimnasio', 'Yoga platform': 'Plataforma de yoga', 'Parking': 'Estacionamiento', 'Public beach access 5 minute walk': 'Acceso a la playa pública a 5 minutos caminando', 'Public beach access 7 minute walk': 'Acceso a la playa pública a 7 minutos caminando', 'Shared infinity pool': 'Piscina infinita compartida', 'Shared pool': 'Piscina compartida', 'Pool': 'Piscina', 'Shared outdoor pool': 'Piscina exterior compartida', 'Private natural pool': 'Piscina natural privada', 'Shared gym': 'Gimnasio compartido', 'Kitchen': 'Cocina', 'Chef-ready kitchen': 'Cocina lista para chef', 'Wi-Fi': 'Wi‑Fi', 'Air conditioning': 'Aire acondicionado', 'Private patio or balcony': 'Patio o balcón privado', 'Patio or balcony': 'Patio o balcón', 'Private rancho': 'Rancho privado', 'Hammock': 'Hamaca', 'Dedicated workspace': 'Espacio de trabajo dedicado',
+  'Infinity pool': 'Piscina infinita', 'Gym': 'Gimnasio', 'Yoga platform': 'Plataforma de yoga', 'Parking': 'Estacionamiento', 'Public beach access 5 minute walk': 'Acceso a la playa pública a 5 minutos caminando', 'Private beach path under 5 minute walk (public access about 7 minutes)': 'Sendero privado a la playa a menos de 5 minutos (acceso público a unos 7 minutos)', 'Shared infinity pool': 'Piscina infinita compartida', 'Shared pool': 'Piscina compartida', 'Pool': 'Piscina', 'Shared outdoor pool': 'Piscina exterior compartida', 'Private natural pool': 'Piscina natural privada', 'Shared gym': 'Gimnasio compartido', 'Kitchen': 'Cocina', 'Chef-ready kitchen': 'Cocina lista para chef', 'Wi-Fi': 'Wi‑Fi', 'Air conditioning': 'Aire acondicionado', 'Private patio or balcony': 'Patio o balcón privado', 'Patio or balcony': 'Patio o balcón', 'Private rancho': 'Rancho privado', 'Hammock': 'Hamaca', 'Dedicated workspace': 'Espacio de trabajo dedicado',
   '5 beds': '5 camas', '3 beds': '3 camas', '2 beds': '2 camas', '1 bedroom studio': 'Estudio de 1 habitación', '5 baths': '5 baños', '2 baths': '2 baños', '1 bath': '1 baño',
   'Bathroom': 'Baño', 'Bedroom and laundry': 'Habitación y lavandería', 'Kitchen and dining': 'Cocina y comedor', 'Outdoor and location': 'Exteriores y ubicación', 'Location and outdoor': 'Ubicación y exteriores', 'Outdoor and facilities': 'Exteriores e instalaciones', 'Parking and services': 'Estacionamiento y servicios', 'Services': 'Servicios', 'Views and bathroom': 'Vistas y baño', 'Guest access': 'Acceso de huéspedes', 'Other things to note': 'Otros aspectos a tener en cuenta', 'Not included': 'No incluido',
   'Bathtub': 'Bañera', 'Hair dryer': 'Secadora de cabello', 'Body soap': 'Jabón corporal', 'Outdoor shower': 'Ducha exterior', 'Hot water': 'Agua caliente', 'Shower gel': 'Gel de ducha', 'Essentials': 'Artículos esenciales', 'Hangers': 'Ganchos', 'Bed linens': 'Ropa de cama', 'Cotton linens': 'Sábanas de algodón', 'Extra pillows and blankets': 'Almohadas y mantas adicionales', 'Room-darkening shades': 'Cortinas opacas', 'Iron': 'Plancha', 'Safe': 'Caja fuerte', 'Wardrobe storage': 'Armario', 'Clothing storage': 'Espacio para ropa', 'Dresser storage': 'Cómoda', 'Refrigerator': 'Refrigerador', 'Double refrigerator': 'Refrigerador doble', 'Microwave': 'Microondas', 'Dishwasher': 'Lavavajillas', 'Freezer': 'Congelador', 'Gas stove': 'Cocina de gas', 'Electric stove': 'Cocina eléctrica', 'Stove': 'Cocina', 'Oven': 'Horno', 'Coffee maker': 'Cafetera', 'Dining table': 'Mesa de comedor', 'Beach essentials': 'Artículos de playa', 'Sun loungers': 'Tumbonas', 'Pets allowed for a fee': 'Se permiten mascotas con costo adicional', 'Long-term stays allowed': 'Se permiten estadías largas', 'Self check-in with keypad': 'Entrada autónoma con teclado', 'Housekeeping is available at an extra cost': 'Servicio de limpieza disponible con costo adicional', 'Free parking on premises': 'Estacionamiento gratuito en el lugar', 'Luggage drop-off allowed': 'Se permite dejar equipaje', 'Private entrance': 'Entrada privada', 'Backyard': 'Patio trasero', 'Outdoor furniture': 'Muebles de exterior', 'Barbecue grill': 'Parrilla', 'Private barbecue grill': 'Parrilla privada', 'Private gas barbecue grill': 'Parrilla de gas privada', 'Shared gas barbecue grill': 'Parrilla de gas compartida', 'Shared barbecue grill': 'Parrilla compartida',
@@ -1089,6 +1107,7 @@ const spanishSuiteText = {
   'Expect jungle sounds from howler monkeys, macaws, birds, and other wildlife.': 'Espere sonidos de la selva: monos aulladores, lapas, aves y otros animales.',
   'Exterior security cameras, carbon monoxide alarm, and heating are not available.': 'No hay cámaras de seguridad exteriores, detector de monóxido de carbono ni calefacción.',
   'The whole home is yours to use.': 'Toda la casa es para su uso.',
+  "Private beach path: Our on-property path reaches Playa Arrecife in under 5 minutes. The path is weather-dependent — after heavy rain it may be closed for safety, and you'll use the public beach access instead, about a 7-minute walk.": 'Sendero privado a la playa: Nuestro sendero dentro de la propiedad llega a Playa Arrecife en menos de 5 minutos. El sendero depende del clima: después de lluvias fuertes puede cerrarse por seguridad y se usa el acceso público, a unos 7 minutos caminando.',
   'The private natural pool uses no chemicals and is filtered by plants, lava rocks, small fish, and harmless tadpoles.': 'La piscina natural privada no usa químicos y se filtra con plantas, piedra volcánica, peces pequeños y renacuajos inofensivos.',
   'Please shower thoroughly before entering the natural pool.': 'Por favor dúchese bien antes de entrar a la piscina natural.',
   'One bedroom and one bathroom are accessed from outside the main house.': 'Una habitación y un baño tienen entrada por fuera de la casa principal.',
@@ -1128,13 +1147,13 @@ const spanishSuiteNarratives = {
   },
   6: {
     seoTitle: 'Villa Cacha | Playa Punta Uva Costa Rica',
-    seoDescription: 'Casa de madera de 3 habitaciones para 6 con piscina natural privada sin químicos, amplias terrazas, A/C y árboles frutales, a 7 minutos de Playa Punta Uva. Se aceptan mascotas.',
+    seoDescription: 'Casa de madera de 3 habitaciones para 6 con piscina natural privada sin químicos, A/C y árboles frutales, a menos de 5 minutos de Playa Punta Uva por un sendero privado. Se aceptan mascotas.',
     shortDescription: 'Una casa de tres habitaciones en la selva con piscina natural privada y a pocos minutos de la playa.',
-    description: 'Villa Cacha ofrece una experiencia privada de selva con tres habitaciones, aire acondicionado y una piscina natural filtrada por plantas y roca volcánica. La casa de madera está rodeada de árboles frutales y vida silvestre, a pocos minutos a pie de la playa Arrecife/Punta Uva.',
+    description: 'Villa Cacha ofrece una experiencia privada de selva con tres habitaciones, aire acondicionado y una piscina natural filtrada por plantas y roca volcánica. La casa de madera está rodeada de árboles frutales y vida silvestre, a menos de 5 minutos a pie de la playa Arrecife/Punta Uva por nuestro sendero privado (unos 7 minutos por el acceso público).',
   },
   7: {
     seoTitle: 'Villa Carey | Playa Punta Uva Costa Rica',
-    seoDescription: 'Acogedora casa de madera de 2 habitaciones con A/C en cada cuarto, porche y acceso a piscina infinita cercana, a 7 minutos caminando de Playa Punta Uva, Costa Rica.',
+    seoDescription: 'Acogedora casa de madera de 2 habitaciones con A/C en cada cuarto, porche y acceso a piscina infinita cercana, a menos de 5 minutos de Playa Punta Uva por un sendero privado.',
     shortDescription: 'Una villa cómoda de dos habitaciones, cerca de la playa y con acceso a piscina infinita compartida.',
     description: 'Villa Carey es una base cómoda para explorar Punta Uva y Puerto Viejo. Disfrute dos habitaciones, cocina, aire acondicionado, patio o balcón y acceso a la piscina infinita compartida.',
   },

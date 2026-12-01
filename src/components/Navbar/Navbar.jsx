@@ -6,6 +6,7 @@ import { getLocalizedSuites } from '../../data/suites'
 import { puertoViejoContent } from '../../data/puertoViejo'
 import BookingModal from '../BookingModal/BookingModal'
 import CurrencySwitch from '../CurrencySwitch/CurrencySwitch'
+import SiteSearch from '../SiteSearch/SiteSearch'
 import { useDialogFocus } from '../../hooks/useDialogFocus'
 import { useLanguage } from '../../i18n/LanguageContext'
 import styles from './Navbar.module.css'
@@ -174,12 +175,14 @@ export default function Navbar() {
                 </Link>
               )
             )}
+            <SiteSearch />
             <LanguageSwitch language={language} setLanguage={setLanguage} t={t} />
             <button type="button" className={styles.bookBtn} onClick={openBookingModal}>
               {t('nav.book')}
             </button>
           </nav>
           <div className={styles.mobileActions}>
+            <SiteSearch />
             <LanguageSwitch language={language} setLanguage={setLanguage} t={t} />
           </div>
 

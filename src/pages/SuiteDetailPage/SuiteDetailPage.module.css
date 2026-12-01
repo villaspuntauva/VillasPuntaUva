@@ -266,6 +266,11 @@
   text-align: center;
 }
 
+.factHighlight {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
 .sectionBlock {
   padding: 28px;
 }

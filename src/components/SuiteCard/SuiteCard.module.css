@@ -59,6 +59,26 @@
   letter-spacing: 0.03em;
 }
 
+.frontBeach {
+  display: inline-flex;
+  align-self: flex-start;
+  width: fit-content;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+}
+
+.frontBeachPrivate {
+  background: var(--color-primary);
+}
+
 /* Back face (hover reveal) */
 .back {
   position: absolute;

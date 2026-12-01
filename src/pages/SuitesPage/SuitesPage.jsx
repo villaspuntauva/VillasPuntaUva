@@ -2,8 +2,9 @@ import { useMemo, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { IoBedOutline, IoPeopleOutline } from 'react-icons/io5'
 import { LuBath } from 'react-icons/lu'
+import { MdBeachAccess } from 'react-icons/md'
 import BookingWidget from '../../sections/BookingWidget/BookingWidget'
-import { findNearbyAvailableStay, getLocalizedSuites, getLowestNightlyRate, getMinNights, isSuiteAvailable } from '../../data/suites'
+import { findNearbyAvailableStay, getBeachAccess, getLocalizedSuites, getLowestNightlyRate, getMinNights, isSuiteAvailable } from '../../data/suites'
 import { useAvailability } from '../../data/availability'
 import styles from './SuitesPage.module.css'
 import { useLanguage } from '../../i18n/LanguageContext'
@@ -98,6 +99,7 @@ function SuiteListingCard({ suite, dimmed, searchParams, stayBadge }) {
   const { language, locale, t, localizePath } = useLanguage()
   const { formatPrice } = useCurrency()
   const query = searchParams?.toString()
+  const beach = getBeachAccess(suite, language)
   return (
     <Link
       to={localizePath(`/suites/${suite.slug}${query ? `?${query}` : ''}`)}
@@ -138,6 +140,10 @@ function SuiteListingCard({ suite, dimmed, searchParams, stayBadge }) {
             {t('suites.sleeps', { count: suite.sleeps })}
           </span>
         </div>
+        <p className={`${styles.beachAccess} ${beach.privatePath ? styles.beachAccessPrivate : ''}`}>
+          <MdBeachAccess size={18} aria-hidden="true" />
+          {beach.label}
+        </p>
       </div>
     </Link>
   )
