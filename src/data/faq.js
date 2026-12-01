@@ -24,7 +24,7 @@ const faqSectionsEn = [
       },
       {
         question: 'Is there a washer and dryer available?',
-        answer: 'Yes, in Villa Mariposa, Villa Presidente, Villa Angel, Villa Cacha, and Villa Carey. Villa Tucan and Villa Colibrí do not have an in-unit washer/dryer.',
+        answer: 'Yes, in Villa Mariposa, Villa Presidente, Villa Angel, Villa Cacha, and Villa Carey. In Villa Mariposa, Villa Presidente, Villa Angel, and Villa Carey, laundry is free for stays of 5 nights or more; for stays under 5 nights, there is a laundry fee of ₡4,500 (US$10) per night, charged for the whole reservation. Laundry in Villa Cacha is always free. Villa Tucan and Villa Colibrí do not have an in-unit washer/dryer.',
       },
       {
         question: 'Do you have a safe for valuables?',
@@ -159,7 +159,7 @@ const faqSectionsEs = [
       },
       {
         question: '¿Hay lavadora y secadora disponibles?',
-        answer: 'Sí, en Villa Mariposa, Villa Presidente, Villa Angel, Villa Cacha y Villa Carey. Villa Tucan y Villa Colibrí no cuentan con lavadora/secadora en la unidad.',
+        answer: 'Sí, en Villa Mariposa, Villa Presidente, Villa Angel, Villa Cacha y Villa Carey. En Villa Mariposa, Villa Presidente, Villa Angel y Villa Carey, la lavandería es gratuita para estadías de 5 noches o más; para estadías de menos de 5 noches, hay un cargo de lavandería de ₡4 500 (US$10) por noche, aplicado a toda la reserva. La lavandería en Villa Cacha siempre es gratuita. Villa Tucan y Villa Colibrí no cuentan con lavadora/secadora en la unidad.',
       },
       {
         question: '¿Tienen caja fuerte para objetos de valor?',
