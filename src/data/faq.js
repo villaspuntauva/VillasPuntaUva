@@ -86,7 +86,7 @@ const faqSectionsEn = [
       },
       {
         question: 'Does pricing change during the holidays?',
-        answer: 'Yes, holiday rates apply for Christmas (Dec 19–30) and New Year’s (Dec 31–Jan 2), shown automatically when those dates are selected.',
+        answer: 'Yes, holiday rates apply for Christmas (Dec 23–30) and New Year’s (Dec 31–Jan 2), shown automatically when those dates are selected.',
       },
       {
         question: 'Are there any discounts available?',
@@ -221,7 +221,7 @@ const faqSectionsEs = [
       },
       {
         question: '¿Las tarifas cambian en fechas festivas?',
-        answer: 'Sí, se aplican tarifas especiales en Navidad (19–30 de diciembre) y Año Nuevo (31 de diciembre–2 de enero), que se muestran automáticamente al seleccionar esas fechas.',
+        answer: 'Sí, se aplican tarifas especiales en Navidad (23–30 de diciembre) y Año Nuevo (31 de diciembre–2 de enero), que se muestran automáticamente al seleccionar esas fechas.',
       },
       {
         question: '¿Hay descuentos disponibles?',

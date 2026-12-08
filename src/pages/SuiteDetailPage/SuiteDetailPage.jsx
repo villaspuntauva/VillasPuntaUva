@@ -28,6 +28,7 @@ import {
   calculateSuiteStay,
   getBeachAccess,
   getLowestNightlyRate,
+  showsOnly2027Rates,
   getHolidayMinNightDates,
   getLocalizedSuite,
   getMinNights,
@@ -134,6 +135,25 @@ function getCheckoutExcludedRanges(occupiedRanges) {
     start: addDays(range.start, 1),
     end: addDays(range.end, 1),
   }))
+}
+
+function RateCards({ rates, t, formatPrice }) {
+  return (
+    <div className={styles.rateCards}>
+      <div className={styles.rateCard}>
+        <LuCalendarDays size={20} />
+        <h3>{t('suites.rateHigh')}</h3>
+        <p>{formatPrice(rates.high.weekday)} {t('suites.weekdays')}</p>
+        <p>{formatPrice(rates.high.weekend)} {t('suites.weekends')}</p>
+      </div>
+      <div className={styles.rateCard}>
+        <LuCalendarDays size={20} />
+        <h3>{t('suites.rateLow')}</h3>
+        <p>{formatPrice(rates.low.weekday)} {t('suites.weekdays')}</p>
+        <p>{formatPrice(rates.low.weekend)} {t('suites.weekends')}</p>
+      </div>
+    </div>
+  )
 }
 
 function uniqueImages(images) {
@@ -658,6 +678,7 @@ export default function SuiteDetailPage() {
 
   const rates2026 = getRatesForDate(suite, new Date(2026, 0, 1))
   const rates2027 = getRatesForDate(suite, new Date(2027, 0, 1))
+  const only2027Rates = showsOnly2027Rates()
 
   // Each villa is an accommodation inside the one LodgingBusiness declared
   // in index.html (#property), not a business of its own.
@@ -742,37 +763,15 @@ export default function SuiteDetailPage() {
           </div>
 
           <div className={styles.sectionBlock}>
-            <h2>{t('suites.rates')}</h2>
-            <div className={styles.rateCards}>
-              <div className={styles.rateCard}>
-                <LuCalendarDays size={20} />
-                <h3>{t('suites.rateHigh')}</h3>
-                <p>{formatPrice(rates2026.high.weekday)} {t('suites.weekdays')}</p>
-                <p>{formatPrice(rates2026.high.weekend)} {t('suites.weekends')}</p>
-              </div>
-              <div className={styles.rateCard}>
-                <LuCalendarDays size={20} />
-                <h3>{t('suites.rateLow')}</h3>
-                <p>{formatPrice(rates2026.low.weekday)} {t('suites.weekdays')}</p>
-                <p>{formatPrice(rates2026.low.weekend)} {t('suites.weekends')}</p>
-              </div>
-            </div>
+            {!only2027Rates && (
+              <>
+                <h2>{t('suites.rates')}</h2>
+                <RateCards rates={rates2026} t={t} formatPrice={formatPrice} />
+              </>
+            )}
 
-            <h2 className={styles.nextYearRates}>{t('suites.rates2027')}</h2>
-            <div className={styles.rateCards}>
-              <div className={styles.rateCard}>
-                <LuCalendarDays size={20} />
-                <h3>{t('suites.rateHigh')}</h3>
-                <p>{formatPrice(rates2027.high.weekday)} {t('suites.weekdays')}</p>
-                <p>{formatPrice(rates2027.high.weekend)} {t('suites.weekends')}</p>
-              </div>
-              <div className={styles.rateCard}>
-                <LuCalendarDays size={20} />
-                <h3>{t('suites.rateLow')}</h3>
-                <p>{formatPrice(rates2027.low.weekday)} {t('suites.weekdays')}</p>
-                <p>{formatPrice(rates2027.low.weekend)} {t('suites.weekends')}</p>
-              </div>
-            </div>
+            <h2 className={only2027Rates ? undefined : styles.nextYearRates}>{t('suites.rates2027')}</h2>
+            <RateCards rates={rates2027} t={t} formatPrice={formatPrice} />
 
             <div className={styles.feesGrid}>
               <div className={styles.feesColumn}>

@@ -257,7 +257,7 @@ export const suites = [
       },
     ],
     holidayRates: [
-      { start: '2026-12-19', end: '2026-12-30', rate: 700 },
+      { start: '2026-12-23', end: '2026-12-30', rate: 700 },
       { start: '2026-12-31', end: '2027-01-02', rate: 850 },
       { start: '2027-03-25', end: '2027-03-27', rate: 850 },
       { start: '2027-12-18', end: '2027-12-30', rate: 700 },
@@ -354,7 +354,7 @@ export const suites = [
       },
     ],
     holidayRates: [
-      { start: '2026-12-19', end: '2026-12-30', rate: 250 },
+      { start: '2026-12-23', end: '2026-12-30', rate: 250 },
       { start: '2026-12-31', end: '2027-01-02', rate: 300 },
       { start: '2027-03-25', end: '2027-03-27', rate: 300 },
       { start: '2027-12-18', end: '2027-12-30', rate: 250 },
@@ -455,7 +455,7 @@ export const suites = [
       },
     ],
     holidayRates: [
-      { start: '2026-12-19', end: '2026-12-30', rate: 700 },
+      { start: '2026-12-23', end: '2026-12-30', rate: 700 },
       { start: '2026-12-31', end: '2027-01-02', rate: 850 },
       { start: '2027-03-25', end: '2027-03-27', rate: 850 },
       { start: '2027-12-18', end: '2027-12-30', rate: 700 },
@@ -550,7 +550,7 @@ export const suites = [
       },
     ],
     holidayRates: [
-      { start: '2026-12-19', end: '2026-12-30', rate: 125 },
+      { start: '2026-12-23', end: '2026-12-30', rate: 125 },
       { start: '2026-12-31', end: '2027-01-02', rate: 175 },
       { start: '2027-03-25', end: '2027-03-27', rate: 175 },
       { start: '2027-12-18', end: '2027-12-30', rate: 125 },
@@ -647,7 +647,7 @@ export const suites = [
       },
     ],
     holidayRates: [
-      { start: '2026-12-19', end: '2026-12-30', rate: 300 },
+      { start: '2026-12-23', end: '2026-12-30', rate: 300 },
       { start: '2026-12-31', end: '2027-01-02', rate: 400 },
       { start: '2027-03-25', end: '2027-03-27', rate: 400 },
       { start: '2027-12-18', end: '2027-12-30', rate: 300 },
@@ -746,7 +746,7 @@ export const suites = [
       },
     ],
     holidayRates: [
-      { start: '2026-12-19', end: '2026-12-30', rate: 400 },
+      { start: '2026-12-23', end: '2026-12-30', rate: 400 },
       { start: '2026-12-31', end: '2027-01-02', rate: 500 },
       { start: '2027-03-25', end: '2027-03-27', rate: 500 },
       { start: '2027-12-18', end: '2027-12-30', rate: 400 },
@@ -847,7 +847,7 @@ export const suites = [
       },
     ],
     holidayRates: [
-      { start: '2026-12-19', end: '2026-12-30', rate: 200 },
+      { start: '2026-12-23', end: '2026-12-30', rate: 200 },
       { start: '2026-12-31', end: '2027-01-02', rate: 250 },
       { start: '2027-03-25', end: '2027-03-27', rate: 250 },
       { start: '2027-12-18', end: '2027-12-30', rate: 200 },
@@ -908,7 +908,16 @@ export const getBeachAccess = (suite, language = 'en') => {
   return { privatePath: false, label: es ? 'A 5 min caminando de la playa' : '5-min walk to the beach' }
 }
 
-export const getLowestNightlyRate = (suite, referenceDate = new Date()) => {
+// From the last week of December 2026 the site shows only 2027 rates, and
+// "from" prices use the lowest 2027 rate instead of the current 2026 one.
+export const RATES_2027_DISPLAY_FROM = new Date(2026, 11, 25)
+
+export const showsOnly2027Rates = (now = new Date()) => now >= RATES_2027_DISPLAY_FROM
+
+// The date whose rate card the "from" price is based on.
+const getDisplayRateDate = (now = new Date()) => (showsOnly2027Rates(now) ? new Date(2027, 0, 1) : now)
+
+export const getLowestNightlyRate = (suite, referenceDate = getDisplayRateDate()) => {
   const rates = getRatesForDate(suite, referenceDate)
   return Math.min(rates.high.weekday, rates.high.weekend, rates.low.weekday, rates.low.weekend)
 }
