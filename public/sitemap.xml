@@ -138,18 +138,18 @@
   </url>
 
   <url>
-    <loc>https://www.villaspuntauva.com/suites/carey-house</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.villaspuntauva.com/suites/carey-house" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.villaspuntauva.com/es/suites/carey-house" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.villaspuntauva.com/suites/carey-house" />
+    <loc>https://www.villaspuntauva.com/suites/villa-carey</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.villaspuntauva.com/suites/villa-carey" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.villaspuntauva.com/es/suites/villa-carey" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.villaspuntauva.com/suites/villa-carey" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.villaspuntauva.com/es/suites/carey-house</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.villaspuntauva.com/suites/carey-house" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.villaspuntauva.com/es/suites/carey-house" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.villaspuntauva.com/suites/carey-house" />
+    <loc>https://www.villaspuntauva.com/es/suites/villa-carey</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.villaspuntauva.com/suites/villa-carey" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.villaspuntauva.com/es/suites/villa-carey" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.villaspuntauva.com/suites/villa-carey" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -39,7 +39,7 @@ const SUITE_SLUGS = [
   'villa-colibri',
   'villa-angel',
   'villa-cacha',
-  'carey-house',
+  'villa-carey',
 ]
 
 const ALL_PATHS = [...BASE_PATHS, ...SUITE_SLUGS.map((slug) => `/suites/${slug}`)]

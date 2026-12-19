@@ -124,7 +124,6 @@ export default function SuitesGallery() {
               >
                 <SuiteCard
                   name={suite.name}
-                  location={suite.location}
                   slug={suite.slug}
                   image={suite.image}
                   bedrooms={suite.bedrooms}

@@ -40,6 +40,7 @@ import {
 } from '../../data/suites'
 import { getReservedRanges, useAvailability } from '../../data/availability'
 import BookingModal from '../../components/BookingModal/BookingModal'
+import { setPageBookingMessage } from '../../data/bookingMessage'
 import GuestPicker from '../../components/GuestPicker/GuestPicker'
 import DateRangePicker from '../../components/DateRangePicker/DateRangePicker'
 import styles from './SuiteDetailPage.module.css'
@@ -529,6 +530,34 @@ function BookingPanel({ suite }) {
     return ''
   }, [arrival, departure, guestCount, suite, minNights, availability])
   const visibleEstimate = error ? null : estimate
+
+  // Pre-typed WhatsApp message so the guest doesn't have to repeat the
+  // villa, dates and party size they already picked here. Without valid
+  // dates it just names the villa.
+  const requestMessage = useMemo(() => {
+    if (!visibleEstimate) return t('booking.requestVilla', { suite: suite.name })
+    const dates = new Intl.DateTimeFormat(locale, { month: 'long', day: 'numeric', year: 'numeric' })
+      .formatRange(arrival, departure)
+    const party = [`${guestCount} ${(guestCount === 1 ? t('common.guest') : t('common.guests')).toLowerCase()}`]
+    if (kidsUnder5 > 0) {
+      party.push(kidsUnder5 === 1 ? t('booking.requestKidOne') : t('booking.requestKidsMany', { count: kidsUnder5 }))
+    }
+    if (petCount > 0) {
+      party.push(`${petCount} ${(petCount === 1 ? t('common.pet') : t('common.pets')).toLowerCase()}`)
+    }
+    return t('booking.requestMessage', {
+      suite: suite.name,
+      dates,
+      party: party.join(', '),
+      total: formatPrice(visibleEstimate.total),
+    })
+  }, [visibleEstimate, locale, arrival, departure, guestCount, kidsUnder5, petCount, suite.name, t, formatPrice])
+
+  // Shared with the Book Now pop-up in the navbar, so both buttons open the same chat.
+  useEffect(() => {
+    setPageBookingMessage(requestMessage)
+  }, [requestMessage])
+  useEffect(() => () => setPageBookingMessage(null), [])
 
   const updateValue = (updates) => {
     setBookingValue((current) => ({

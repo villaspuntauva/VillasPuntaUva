@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/suites/carey-house",
+      "destination": "/suites/villa-carey",
+      "permanent": true
+    },
+    {
+      "source": "/suites/carey-house/",
+      "destination": "/suites/villa-carey",
+      "permanent": true
+    },
+    {
+      "source": "/es/suites/carey-house",
+      "destination": "/es/suites/villa-carey",
+      "permanent": true
+    },
+    {
+      "source": "/es/suites/carey-house/",
+      "destination": "/es/suites/villa-carey",
+      "permanent": true
+    },
+    {
       "source": "/attractions",
       "destination": "/explore",
       "permanent": true
@@ -68,7 +88,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?:es/?)?|(?:es/)?(?:suites(?:/(?:villa-mariposa|villa-tucan|villa-presidente|villa-colibri|villa-angel|villa-cacha|carey-house))?|location|puerto-viejo-costa-rica|about|explore|retreats|contact|faq|privacy|terms|refunds|cookies)/?)",
+      "source": "/((?:es/?)?|(?:es/)?(?:suites(?:/(?:villa-mariposa|villa-tucan|villa-presidente|villa-colibri|villa-angel|villa-cacha|villa-carey))?|location|puerto-viejo-costa-rica|about|explore|retreats|contact|faq|privacy|terms|refunds|cookies)/?)",
       "destination": "/index.html"
     }
   ],

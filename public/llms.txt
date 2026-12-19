@@ -13,7 +13,7 @@ Sleeps = base capacity. Up to the max is allowed for a nightly extra-guest fee. 
 - [Villa Cacha](https://www.villaspuntauva.com/suites/villa-cacha): 3 bedrooms, 2 bathrooms, sleeps 6 (max 8), 2-night minimum, private natural pool
 - [Villa Tucan](https://www.villaspuntauva.com/suites/villa-tucan): 2 bedrooms, 2 bathrooms, sleeps 4 (max 6), 2-night minimum
 - [Villa Angel](https://www.villaspuntauva.com/suites/villa-angel): 2 bedrooms, 2 bathrooms, sleeps 4 (max 6), 2-night minimum
-- [Villa Carey](https://www.villaspuntauva.com/suites/carey-house): 2 bedrooms, 1 bathroom, sleeps 4 (max 5), no minimum stay
+- [Villa Carey](https://www.villaspuntauva.com/suites/villa-carey): 2 bedrooms, 1 bathroom, sleeps 4 (max 5), no minimum stay
 - [Villa Colibri](https://www.villaspuntauva.com/suites/villa-colibri): 1 bedroom, 1 bathroom, sleeps 2 (max 3), no minimum stay
 
 All villas are pet-friendly (for a nightly fee). Rates and availability are shown on each villa page.

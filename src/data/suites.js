@@ -141,7 +141,7 @@ const careyPhotoSections = makePhotoSections('carey', [
   { title: 'Beach', images: arrecifeBeachImages },
 ])
 
-const colibriFeaturedGallery = [...makeSuiteImages('colibri', [2, 8, 6, 12]), sharedPoolFeatureImage]
+const colibriFeaturedGallery = [...makeSuiteImages('colibri', [13, 2, 8, 6]), sharedPoolFeatureImage]
 const colibriPhotoSections = makePhotoSections('colibri', [
   { title: 'Bedroom 1', numbers: [ 4, 8, 10] },
   { title: 'Dining Room', numbers: [6, 7] },
@@ -757,7 +757,7 @@ export const suites = [
     id: 7,
     name: 'Villa Carey',
     location: 'Puerto Viejo',
-    slug: 'carey-house',
+    slug: 'villa-carey',
     airbnbUrl: 'https://www.airbnb.ca/rooms/1360877574407543821',
     image: '/images/suites/carey/carey-12.webp',
     gallery: makeGalleryFromPhotoSections(careyFeaturedGallery, careyPhotoSections),
@@ -908,16 +908,15 @@ export const getBeachAccess = (suite, language = 'en') => {
   return { privatePath: false, label: es ? 'A 5 min caminando de la playa' : '5-min walk to the beach' }
 }
 
-// From the last week of December 2026 the site shows only 2027 rates, and
-// "from" prices use the lowest 2027 rate instead of the current 2026 one.
+// From the last week of December 2026 villa pages show only the 2027 rate cards.
 export const RATES_2027_DISPLAY_FROM = new Date(2026, 11, 25)
 
 export const showsOnly2027Rates = (now = new Date()) => now >= RATES_2027_DISPLAY_FROM
 
-// The date whose rate card the "from" price is based on.
-const getDisplayRateDate = (now = new Date()) => (showsOnly2027Rates(now) ? new Date(2027, 0, 1) : now)
+// "From" prices always use the lowest 2027 rate.
+const FROM_PRICE_RATE_DATE = new Date(2027, 0, 1)
 
-export const getLowestNightlyRate = (suite, referenceDate = getDisplayRateDate()) => {
+export const getLowestNightlyRate = (suite, referenceDate = FROM_PRICE_RATE_DATE) => {
   const rates = getRatesForDate(suite, referenceDate)
   return Math.min(rates.high.weekday, rates.high.weekend, rates.low.weekday, rates.low.weekend)
 }

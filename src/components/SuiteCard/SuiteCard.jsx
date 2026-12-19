@@ -7,11 +7,12 @@ import PlaceholderImage from '../PlaceholderImage/PlaceholderImage'
 import styles from './SuiteCard.module.css'
 import { useLanguage } from '../../i18n/LanguageContext'
 
-export default function SuiteCard({ name, location, slug, image, bedrooms, bathrooms, description, beachAccess }) {
+// The whole card links to the villa, and the details sit under the photo at
+// all times, so phones (which have no hover) open the villa in one tap.
+export default function SuiteCard({ name, slug, image, bedrooms, bathrooms, description, beachAccess }) {
   const { t, localizePath } = useLanguage()
   return (
-    <div className={styles.card}>
-      {/* Front face — image + name overlay */}
+    <Link to={localizePath(`/suites/${slug}`)} className={styles.card}>
       <div className={styles.front}>
         {image ? (
           <div className={styles.imageWrap}>
@@ -24,7 +25,7 @@ export default function SuiteCard({ name, location, slug, image, bedrooms, bathr
             />
           </div>
         ) : (
-          <PlaceholderImage label={name} aspectRatio="3/4" />
+          <PlaceholderImage label={name} aspectRatio="4/3" />
         )}
         <div className={styles.frontOverlay}>
           <img
@@ -33,7 +34,6 @@ export default function SuiteCard({ name, location, slug, image, bedrooms, bathr
             className={styles.frontIcon}
           />
           <h3 className={styles.frontName}>{name}</h3>
-          <p className={styles.frontLocation}>{location}</p>
           {beachAccess && (
             <p className={`${styles.frontBeach} ${beachAccess.privatePath ? styles.frontBeachPrivate : ''}`}>
               <MdBeachAccess size={14} aria-hidden="true" />
@@ -43,14 +43,7 @@ export default function SuiteCard({ name, location, slug, image, bedrooms, bathr
         </div>
       </div>
 
-      {/* Back face — details on hover */}
-      <div className={styles.back}>
-        <img
-          src="/images/logos/logo-white.png"
-          alt=""
-          className={styles.backIcon}
-        />
-        <h3 className={styles.backName}>{name}</h3>
+      <div className={styles.details}>
         <div className={styles.specs}>
           <span className={styles.spec}>
             <IoBedOutline size={18} />
@@ -61,11 +54,11 @@ export default function SuiteCard({ name, location, slug, image, bedrooms, bathr
             {bathrooms} {bathrooms === 1 ? (t('common.guest').startsWith('H') ? 'Baño' : 'Bath') : (t('common.guest').startsWith('H') ? 'Baños' : 'Baths')}
           </span>
         </div>
-        <p className={styles.backDesc}>{description}</p>
-        <Link to={localizePath(`/suites/${slug}`)} className={styles.viewLink}>
+        <p className={styles.desc}>{description}</p>
+        <span className={styles.viewLink}>
           {t('suites.viewDetails')} <HiArrowRight size={18} />
-        </Link>
+        </span>
       </div>
-    </div>
+    </Link>
   )
 }

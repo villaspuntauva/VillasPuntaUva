@@ -1,7 +1,12 @@
 .hero {
   position: relative;
-  height: 100vh;
-  min-height: 600px;
+  /* Shorter than the screen so the date search bar below (which overlaps
+     the bottom of the photo) is visible on first load without scrolling. */
+  height: calc(100vh - 140px);
+  height: calc(100svh - 140px);
+  min-height: 480px;
+  padding-bottom: 96px;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: center;

@@ -5,9 +5,13 @@ import styles from './BookingModal.module.css'
 import { useLanguage } from '../../i18n/LanguageContext'
 import { useDialogFocus } from '../../hooks/useDialogFocus'
 import { business } from '../../data/business'
+import { usePageBookingMessage } from '../../data/bookingMessage'
 
+// The WhatsApp chat opens with a message already typed (never sent): the
+// current page's booking details if it set any, otherwise a generic starter.
 export default function BookingModal({ onClose }) {
   const { t, localizePath } = useLanguage()
+  const message = usePageBookingMessage() ?? t('booking.requestGeneric')
   const dialogRef = useDialogFocus(true, onClose)
 
   useEffect(() => {
@@ -47,7 +51,7 @@ export default function BookingModal({ onClose }) {
         <p id="booking-modal-text">
           {t('booking.modalText', { phone: business.phone })}
         </p>
-        <a href={business.whatsappHref} className={styles.action} target="_blank" rel="noopener noreferrer">
+        <a href={`${business.whatsappHref}?text=${encodeURIComponent(message)}`} className={styles.action} target="_blank" rel="noopener noreferrer">
           {t('booking.message', { phone: business.phone })}
         </a>
         <p className={styles.notice}>
