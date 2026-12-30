@@ -103,6 +103,32 @@ export default function PuertoViejoPage() {
         </div>
       </section>
 
+      {/* Around town: day and night photo grids */}
+      <section id="around-town" className={styles.town}>
+        <div className={styles.container}>
+          <header className={styles.sectionHeader}>
+            <p className={styles.eyebrow}>{c.town.eyebrow}</p>
+            <h2 className={styles.heading}>{c.town.title}</h2>
+            <p className={styles.bodyText}>{c.town.text}</p>
+          </header>
+          {c.town.groups.map((group) => (
+            <div key={group.title} className={styles.townGroup}>
+              <h3 className={styles.subHeading}>{group.title}</h3>
+              <ul className={styles.townGrid}>
+                {group.photos.map((photo) => (
+                  <li key={photo.key}>
+                    <figure className={styles.townFigure}>
+                      <Photo src={images.town[photo.key]} alt={photo.alt} className={styles.townPhoto} placeholderLabel={c.photoComing} />
+                      <figcaption>{photo.caption}</figcaption>
+                    </figure>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Chapter 02: dishes + fruit grid */}
       <section id="food" className={styles.food}>
         <div className={styles.container}>

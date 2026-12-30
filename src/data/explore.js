@@ -34,9 +34,9 @@ export const explore = [
   {
     id: 4,
     name: 'Tours & Nightlife',
-    image: '/images/beach/beach-12.webp',
-    alt: 'Overhead view of palm trees and a quiet Caribbean beach near Puerto Viejo',
-    altEs: 'Vista cenital de palmeras y una playa caribeña tranquila cerca de Puerto Viejo',
+    image: '/images/puerto-viejo/town/puerto-viejo-street-at-night-costa-rica.webp',
+    alt: 'Puerto Viejo street at night with string lights and outdoor restaurant tables',
+    altEs: 'Calle de Puerto Viejo de noche con guirnaldas de luces y mesas al aire libre',
     description: 'Ziplining, horseback riding and live music after dark.',
     descriptionEs: 'Canopy, cabalgatas y música en vivo por la noche.',
     targetId: 'night-life',

@@ -355,6 +355,52 @@
   line-height: 1.6;
 }
 
+/* Around town: the first photo of each group fills a 2x2 block */
+.town {
+  padding-bottom: 120px;
+}
+
+.townGroup + .townGroup {
+  margin-top: 72px;
+}
+
+.townGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+  list-style: none;
+}
+
+.townGrid > li:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.townFigure {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  margin: 0;
+}
+
+.townPhoto {
+  aspect-ratio: 3 / 2;
+  border-radius: 14px;
+}
+
+.townGrid > li:first-child .townPhoto {
+  flex: 1;
+  min-height: 0;
+}
+
+.townFigure figcaption {
+  margin-top: 10px;
+  color: var(--color-text-light);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
 /* Chapter 02: food + fruit grid */
 .food {
   padding: 120px 0;
@@ -802,6 +848,24 @@
 }
 
 @media (max-width: 640px) {
+  .town {
+    padding-bottom: 88px;
+  }
+
+  .townGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+  }
+
+  .townGrid > li:first-child {
+    grid-row: auto;
+  }
+
+  /* An odd photo out would leave a gap, so the last one goes full width. */
+  .townGrid > li:last-child {
+    grid-column: span 2;
+  }
+
   .hero {
     min-height: 88svh;
   }

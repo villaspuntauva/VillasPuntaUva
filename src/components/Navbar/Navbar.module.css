@@ -44,7 +44,7 @@
 .desktopNav {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 4px;
 }
 
 .languageSwitch {
@@ -86,7 +86,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 8px 14px;
+  padding: 8px 10px;
   border-radius: 999px;
 }
 
@@ -288,14 +288,15 @@
   color: var(--color-primary);
 }
 
-@media (max-width: 1440px) {
-  .desktopNav {
-    gap: 4px;
-  }
+/* Spanish labels are longer, so the links and button tighten up to keep
+   "Reservar" inside the bar. */
+.navbar:lang(es) .navLink {
+  padding: 8px 6px;
+  font-size: 0.875rem;
+}
 
-  .navLink {
-    padding: 8px 10px;
-  }
+.navbar:lang(es) .bookBtn {
+  padding: 10px 20px;
 }
 
 /* With the Puerto Viejo item the full menu (longest in Spanish) no longer

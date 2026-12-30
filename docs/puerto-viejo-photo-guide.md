@@ -15,10 +15,11 @@ Each photo is listed in `images` at the top of `src/data/puertoViejo.js`. When a
 
 | Page section | Slot | Orientation | Suggested file name | What to shoot |
 |---|---|---|---|---|
-| Hero | `hero` | Landscape, cinematic | `hero/puerto-viejo-caribbean-coast-costa-rica.webp` | Atmospheric, not a postcard: early light, the coast road, or the town waking up |
-| 01 Culture | `culture` | Portrait 4:5 | `culture/roadside-fruit-stand-puerto-viejo-costa-rica.webp` | Done: roadside fruit stand (Cocles Lifestyle 4) |
-| 01 Culture | `cultureDetail1` | Landscape 4:3 | `culture/tuk-tuk-main-road-puerto-viejo-costa-rica.webp` | Done: tuk-tuk on the main road (Cocles Lifestyle 15) |
-| 01 Culture | `cultureDetail2` | Landscape 4:3 | `culture/surfboards-playa-cocles-puerto-viejo-costa-rica.webp` | Done: surfboards at Cocles (Cocles Lifestyle 40) |
+| Hero | `hero` | Landscape, cinematic | `hero/puerto-viejo-town-beach-palms-costa-rica.webp` | Done: town beach with palms and bougainvillea (PV DAY 49) |
+| 01 Culture | `culture` | Portrait 4:5 | `culture/welcome-to-wolaba-sign-puerto-viejo-costa-rica.webp` | Done: Wolaba welcome sign (PV DAY 42) |
+| 01 Culture | `cultureDetail1` | Landscape 4:3 | `culture/limonese-creole-signs-puerto-viejo-costa-rica.webp` | Done: Limonese Creole signs (PV DAY 71) |
+| 01 Culture | `cultureDetail2` | Landscape 4:3 | `culture/reggae-flags-beach-stand-puerto-viejo-costa-rica.webp` | Done: stand with reggae flags (PV DAY 51) |
+| Around town | `town.*` (12 slots) | Landscape 3:2 | `town/<subject>-puerto-viejo-costa-rica.webp` | Done. Day: PV DAY 9, 65, 39, 95, 34, 81. Night: PV Night 85, 78, 43, 69, 47, 40 |
 | 02 Food | `food` | Portrait 4:5 | `food/caribbean-patty-cart-puerto-viejo-costa-rica.webp` | Done: patty cart (Cocles Lifestyle 47) |
 | 02 Fruits | `fruits.*` (17 slots) | Square crop | `fruits/<fruit>-puerto-viejo-costa-rica.webp` | **Done.** The full shoot is in `fruits/` as an album: each fruit's best photo has the plain name and is used on the page, and extra shots are numbered `-2`, `-3`, and so on. Group shots are named `tropical-fruit-display-*`, `mixed-tropical-fruit-*` and `cut-tropical-fruit-*`. Rename `unidentified-fruit-*` once you know what it is |
 | 03 Beaches | `beachesFeature` | Wide landscape | `beaches/playa-punta-uva-caribbean-coast-costa-rica.webp` | The strongest beach photo of the whole shoot |
@@ -39,7 +40,9 @@ Each photo is listed in `images` at the top of `src/data/puertoViejo.js`. When a
 
 ## Original files
 
-Keep full-size originals (for example `fruits/Fruits FINAL/`) out of git. That folder is listed in `.gitignore`. Only the resized `.webp` files are published.
+Keep full-size originals (for example `fruits/Fruits FINAL/`) out of git. Any folder with `FINAL` in its name is listed in `.gitignore`. Only the resized `.webp` files are published.
+
+The town shoot is in `town/Puerto Viejo Town FINAL/`, split into `day/` and `night/` and then by subject (`beach-and-boats`, `streets`, `shops-and-crafts`, `restaurants-and-cafes`, `signs-and-culture`, `live-music`). Each file name ends with its original number, so "PV DAY 49" is `day/beach-and-boats/town-beach-palms-day-49.jpg`.
 
 ## Text to check before publishing
 

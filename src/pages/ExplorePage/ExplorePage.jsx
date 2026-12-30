@@ -337,8 +337,8 @@ const activitySections = [
     title: 'Night Life',
     images: [
       '/images/explore/cuisine.webp',
-      '/images/explore/night-1.webp',
-      '/images/explore/night-3.webp',
+      '/images/puerto-viejo/town/live-band-hot-rocks-puerto-viejo-costa-rica.webp',
+      '/images/puerto-viejo/town/string-light-dining-puerto-viejo-costa-rica.webp',
     ],
     contacts: [
       ['Tuktuk Numbers', '+506 8783 4249'],

@@ -9,10 +9,24 @@
 // photos (the old /images/explore/ stand-ins were removed for that reason).
 
 export const images = {
-  hero: '/images/puerto-viejo/hero/playa-cocles-palms-puerto-viejo-costa-rica.webp',
-  culture: '/images/puerto-viejo/culture/roadside-fruit-stand-puerto-viejo-costa-rica.webp',
-  cultureDetail1: '/images/puerto-viejo/culture/tuk-tuk-main-road-puerto-viejo-costa-rica.webp',
-  cultureDetail2: '/images/puerto-viejo/culture/surfboards-playa-cocles-puerto-viejo-costa-rica.webp',
+  hero: '/images/puerto-viejo/hero/puerto-viejo-town-beach-palms-costa-rica.webp',
+  culture: '/images/puerto-viejo/culture/welcome-to-wolaba-sign-puerto-viejo-costa-rica.webp',
+  cultureDetail1: '/images/puerto-viejo/culture/limonese-creole-signs-puerto-viejo-costa-rica.webp',
+  cultureDetail2: '/images/puerto-viejo/culture/reggae-flags-beach-stand-puerto-viejo-costa-rica.webp',
+  town: {
+    boats: '/images/puerto-viejo/town/fishing-boats-puerto-viejo-costa-rica.webp',
+    shipwreck: '/images/puerto-viejo/town/painted-shipwreck-puerto-viejo-costa-rica.webp',
+    market: '/images/puerto-viejo/town/craft-market-stall-puerto-viejo-costa-rica.webp',
+    storefront: '/images/puerto-viejo/town/caribbean-storefront-puerto-viejo-costa-rica.webp',
+    sidewalk: '/images/puerto-viejo/town/crepe-cart-sidewalk-puerto-viejo-costa-rica.webp',
+    tuktuk: '/images/puerto-viejo/town/red-tuk-tuk-town-center-puerto-viejo-costa-rica.webp',
+    street: '/images/puerto-viejo/town/puerto-viejo-street-at-night-costa-rica.webp',
+    band: '/images/puerto-viejo/town/live-band-hot-rocks-puerto-viejo-costa-rica.webp',
+    garden: '/images/puerto-viejo/town/garden-restaurant-night-puerto-viejo-costa-rica.webp',
+    palapas: '/images/puerto-viejo/town/thatched-beach-dining-night-puerto-viejo-costa-rica.webp',
+    nightMarket: '/images/puerto-viejo/town/night-market-stalls-puerto-viejo-costa-rica.webp',
+    reggaeland: '/images/puerto-viejo/town/reggaeland-shop-night-puerto-viejo-costa-rica.webp',
+  },
   food: '/images/puerto-viejo/food/caribbean-patty-cart-puerto-viejo-costa-rica.webp',
   fruits: {
     cacao: '/images/puerto-viejo/fruits/cacao-puerto-viejo-costa-rica.webp',
@@ -64,7 +78,7 @@ const en = {
     eyebrow: 'Puerto Viejo de Talamanca, Costa Rica',
     title: 'Discover Puerto Viejo',
     text: 'Where Caribbean culture, tropical nature and ocean life meet.',
-    alt: 'Palm trees and a grassy path leading to the sea at Playa Cocles, Puerto Viejo, Costa Rica',
+    alt: 'Palm trees and bougainvillea along the town beach in Puerto Viejo, Costa Rica',
   },
   intro: {
     text: "Puerto Viejo de Talamanca is more than a beach destination. It's a small Caribbean town shaped by Afro-Caribbean culture, tropical forest, beaches, surfing, local food and a slower way of life. This page is our answer to the question most visitors ask before they arrive: what is it actually like here?",
@@ -89,9 +103,38 @@ const en = {
       { title: 'Music', text: 'Calypso limonense, reggae and dancehall, from beach bars to Saturday nights.' },
       { title: 'Pace', text: 'Bicycles, open doors and "pura vida" taken seriously.' },
     ],
-    alt: 'Roadside stand piled with pineapples and papayas near Playa Cocles, Puerto Viejo',
-    detail1Alt: 'Blue tuk-tuk driving down the jungle-lined main road in Puerto Viejo, Costa Rica',
-    detail2Alt: 'Colorful surfboards lined up in the sand under a tree at Playa Cocles',
+    alt: 'Red, gold and green "Welcome to Wolaba Puerto Viejo" sign beside the sea',
+    detail1Alt: 'Hand-painted signs on palm trees reading "Gud Mawnin", "Yes Bredda" and "Wappin" in Puerto Viejo',
+    detail2Alt: 'Beachside stand hung with red, gold and green flags under palm trees in Puerto Viejo',
+  },
+  town: {
+    eyebrow: 'Around town',
+    title: 'Puerto Viejo, Day and Night',
+    text: 'The center is small enough to cover on foot: a few streets of painted wooden buildings, craft stalls and cafés, with the sea at the end of the road. After sunset the string lights come on and the music starts.',
+    groups: [
+      {
+        title: 'By day',
+        photos: [
+          { key: 'boats', caption: 'Fishing boats pulled up on the sand in town', alt: 'Green and blue wooden fishing boats on the beach in Puerto Viejo, Costa Rica' },
+          { key: 'shipwreck', caption: 'The painted shipwreck, just offshore', alt: 'Graffiti-covered shipwreck in the bay at Puerto Viejo, framed by a beach almond tree' },
+          { key: 'market', caption: 'Sarongs and handmade jewelry by the road', alt: 'Craft stall with colorful sarongs and handmade jewelry in Puerto Viejo, Costa Rica' },
+          { key: 'storefront', caption: 'Painted wooden storefronts', alt: 'Turquoise and blue two-story wooden storefront in Puerto Viejo, Costa Rica' },
+          { key: 'sidewalk', caption: 'A crêpe cart on the main street', alt: 'Mint-green crêpe cart beside a tiled sidewalk in Puerto Viejo, Costa Rica' },
+          { key: 'tuktuk', caption: 'Tuk-tuks, the local taxi', alt: 'Red tuk-tuk driving through the center of Puerto Viejo, Costa Rica' },
+        ],
+      },
+      {
+        title: 'After dark',
+        photos: [
+          { key: 'street', caption: 'Dinner under the string lights', alt: 'Puerto Viejo street at night with string lights, bougainvillea and outdoor restaurant tables' },
+          { key: 'band', caption: 'Live music at Hot Rocks', alt: 'Band playing live on a purple-lit stage at Hot Rocks in Puerto Viejo, Costa Rica' },
+          { key: 'garden', caption: 'Garden restaurants and painted bicycles', alt: 'Open-air garden restaurant at night with colorful bicycles parked outside in Puerto Viejo' },
+          { key: 'palapas', caption: 'A table in the sand', alt: 'Thatched palapas and candlelit tables on the sand at night in Puerto Viejo, Costa Rica' },
+          { key: 'nightMarket', caption: 'Market stalls open into the evening', alt: 'People browsing lit market stalls at night in Puerto Viejo, Costa Rica' },
+          { key: 'reggaeland', caption: 'Red, gold and green on the main street', alt: 'Reggaeland shop lit up at night with red, gold and green decoration in Puerto Viejo' },
+        ],
+      },
+    ],
   },
   food: {
     eyebrow: 'Chapter 02 — Food & Fruits',
@@ -203,7 +246,7 @@ const es = {
     eyebrow: 'Puerto Viejo de Talamanca, Costa Rica',
     title: 'Descubra Puerto Viejo',
     text: 'Donde se encuentran la cultura caribeña, la naturaleza tropical y la vida junto al mar.',
-    alt: 'Palmeras y un sendero de césped que llega al mar en Playa Cocles, Puerto Viejo, Costa Rica',
+    alt: 'Palmeras y buganvilias en la playa del pueblo de Puerto Viejo, Costa Rica',
   },
   intro: {
     text: 'Puerto Viejo de Talamanca es mucho más que un destino de playa. Es un pequeño pueblo caribeño moldeado por la cultura afrocaribeña, el bosque tropical, las playas, el surf, la comida local y un ritmo de vida más lento. Esta página responde a lo que la mayoría de visitantes se pregunta antes de llegar: ¿cómo es realmente vivir aquí?',
@@ -228,9 +271,38 @@ const es = {
       { title: 'Música', text: 'Calipso limonense, reggae y dancehall, desde los bares de playa hasta los sábados por la noche.' },
       { title: 'Ritmo', text: 'Bicicletas, puertas abiertas y el "pura vida" tomado en serio.' },
     ],
-    alt: 'Puesto de frutas al lado de la carretera con piñas y papayas cerca de Playa Cocles, Puerto Viejo',
-    detail1Alt: 'Tuk-tuk azul por la carretera principal rodeada de selva en Puerto Viejo, Costa Rica',
-    detail2Alt: 'Tablas de surf de colores en la arena bajo un árbol en Playa Cocles',
+    alt: 'Letrero rojo, dorado y verde "Welcome to Wolaba Puerto Viejo" junto al mar',
+    detail1Alt: 'Letreros pintados a mano en palmeras que dicen "Gud Mawnin", "Yes Bredda" y "Wappin" en Puerto Viejo',
+    detail2Alt: 'Puesto junto a la playa con banderas rojas, doradas y verdes bajo las palmeras en Puerto Viejo',
+  },
+  town: {
+    eyebrow: 'Por el pueblo',
+    title: 'Puerto Viejo, de día y de noche',
+    text: 'El centro es tan pequeño que se recorre a pie: unas pocas calles de casas de madera pintadas, puestos de artesanías y cafés, con el mar al final de la calle. Cuando cae el sol se encienden las luces y empieza la música.',
+    groups: [
+      {
+        title: 'De día',
+        photos: [
+          { key: 'boats', caption: 'Botes de pesca sobre la arena, en pleno pueblo', alt: 'Botes de pesca de madera verdes y azules en la playa de Puerto Viejo, Costa Rica' },
+          { key: 'shipwreck', caption: 'El barco encallado y pintado, frente a la costa', alt: 'Barco encallado cubierto de grafitis en la bahía de Puerto Viejo, enmarcado por un almendro de playa' },
+          { key: 'market', caption: 'Pareos y joyería hecha a mano junto a la calle', alt: 'Puesto de artesanías con pareos de colores y joyería hecha a mano en Puerto Viejo, Costa Rica' },
+          { key: 'storefront', caption: 'Fachadas de madera pintada', alt: 'Tienda de madera de dos pisos en turquesa y azul en Puerto Viejo, Costa Rica' },
+          { key: 'sidewalk', caption: 'Un carrito de crepas en la calle principal', alt: 'Carrito de crepas verde menta junto a una acera de mosaico en Puerto Viejo, Costa Rica' },
+          { key: 'tuktuk', caption: 'Los tuk-tuks, el taxi local', alt: 'Tuk-tuk rojo por el centro de Puerto Viejo, Costa Rica' },
+        ],
+      },
+      {
+        title: 'De noche',
+        photos: [
+          { key: 'street', caption: 'Cena bajo las luces', alt: 'Calle de Puerto Viejo de noche con guirnaldas de luces, buganvilias y mesas de restaurante al aire libre' },
+          { key: 'band', caption: 'Música en vivo en Hot Rocks', alt: 'Banda tocando en vivo en un escenario con luz morada en Hot Rocks, Puerto Viejo, Costa Rica' },
+          { key: 'garden', caption: 'Restaurantes de jardín y bicicletas pintadas', alt: 'Restaurante de jardín al aire libre de noche con bicicletas de colores afuera en Puerto Viejo' },
+          { key: 'palapas', caption: 'Una mesa en la arena', alt: 'Ranchos de palma y mesas con velas sobre la arena de noche en Puerto Viejo, Costa Rica' },
+          { key: 'nightMarket', caption: 'Puestos abiertos hasta la noche', alt: 'Personas viendo puestos de artesanías iluminados de noche en Puerto Viejo, Costa Rica' },
+          { key: 'reggaeland', caption: 'Rojo, dorado y verde en la calle principal', alt: 'Tienda Reggaeland iluminada de noche con decoración roja, dorada y verde en Puerto Viejo' },
+        ],
+      },
+    ],
   },
   food: {
     eyebrow: 'Capítulo 02 — Comida y frutas',
